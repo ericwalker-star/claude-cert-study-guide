@@ -25,7 +25,7 @@
 
 ## What Changed in December 2026?
 
-Many third-party blog posts and older prep sheets still reference pre-December 2026 drafts. Key updates verified directly from the latest official PDFs:
+Many third-party blog posts and older prep sheets still reference pre-December 2026 drafts. See also the [full December 2026 Claude Certification Blueprint Diff & Out-of-Scope Table](https://aicertmocks.com/claude-certification-december-2026-changes/). Key updates verified directly from the latest official PDFs:
 
 1. **CCAR-F updated to v1.2 (December 2026)**:
    - Expanded Domain 3 (Claude Code Configuration & Workflows) with **`REVIEW.md`** for repository-scoped code review instructions, **`--max-turns`** and **`--max-budget-usd`** CLI caps, **`--system-prompt` / `--append-system-prompt`** flags, settings permission rules, and **Claude Code hooks** for deterministic enforcement.
