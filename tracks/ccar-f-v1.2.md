@@ -115,5 +115,5 @@ Each 60-item CCAR-F exam draws **4 of these 6 scenarios** (~15 items per scenari
 
 ## Test Your Readiness
 
-- **[Take the Free 10-Question CCAR-F v1.2 Diagnostic](https://aicertmocks.com/ccar-f/)** — no sign-up, instant domain score breakdown, aligned to v1.2.
+- **[Take the Free 10-Question CCAR-F v1.2 Diagnostic](https://aicertmocks.com/ccar-f/)** — no sign-up, instant domain score breakdown, persistent Wrong-Answer Drill mode, plus **3 full-length 60-question CCAR-F v1.2 timed mocks (180 original scenario items)** with zero p. 41 out-of-scope filler.
 - Back to [All 5 Tracks Overview](../README.md).

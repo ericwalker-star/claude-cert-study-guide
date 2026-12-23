@@ -77,7 +77,7 @@ See [checklists/exam-day-and-study-plan.md](checklists/exam-day-and-study-plan.m
 
 Want to test your readiness under real Pearson VUE pacing?
 
-- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks with domain-by-domain scoring and rationales, plus optional full-length 120-minute timed mock exams for [CCAR-F v1.2](https://aicertmocks.com/ccar-f/) and [CCDV-F v1.1](https://aicertmocks.com/ccdv-f/).
+- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks with domain-by-domain scoring, persistent **Wrong-Answer Drill mode**, and full-length 120-minute timed mock exams — including **3 complete 60-question CCAR-F v1.2 mocks (180 original scenario items)** aligned to the December 2026 guide ([CCAR-F v1.2](https://aicertmocks.com/ccar-f/)) and **2 complete 70-question CCDV-F v1.1 mocks (140 items)** ([CCDV-F v1.1](https://aicertmocks.com/ccdv-f/)).
 
 ---
 
