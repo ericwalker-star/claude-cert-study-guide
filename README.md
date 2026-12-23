@@ -1,0 +1,88 @@
+# Claude Certification Study Guide (December 2026)
+
+> Open-source, blueprint-aligned study checklists and exam-day references for all **5 official Anthropic Claude Certification tracks** — verified against December 2026 official Anthropic Partner Academy exam guides and Pearson VUE policies.
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Practice Simulator](https://img.shields.io/badge/Free%20Diagnostics-aicertmocks.com-C25E2E)](https://aicertmocks.com/)
+
+**Independent resource:** Maintained by [AI Cert Mocks](https://aicertmocks.com/). Not affiliated with, endorsed by, or sponsored by Anthropic, PBC or Pearson VUE. Contains **zero leaked exam questions** — every checklist is mapped strictly to publicly published official blueprints.
+
+---
+
+## All 5 Official Claude Certification Tracks (Dec 2026)
+
+| Code | Exam Name | Blueprint Version | Items | Time | Pass Score | Fee | CPN Tier Credit | Study Checklist | Free 10-Q Diagnostic |
+|---|---|---|---:|---:|---:|---:|:---:|---|---|
+| **CCAR-F** | Claude Certified Architect – Foundations | **v1.2** (Dec 2026) | 60 scored | 120 min | 720 / 1,000 | $125 | Yes | [CCAR-F v1.2 Guide](tracks/ccar-f-v1.2.md) | [Take CCAR-F Diagnostic →](https://aicertmocks.com/ccar-f/) |
+| **CCDV-F** | Claude Certified Developer – Foundations | **v1.1** (Dec 7, 2026) | 70 (60 + 10 trial) | 120 min | 720 / 1,000 | $125 | Yes | [CCDV-F v1.1 Guide](tracks/ccdv-f-v1.1.md) | [Take CCDV-F Diagnostic →](https://aicertmocks.com/ccdv-f/) |
+| **CCAO-F** | Claude Certified Associate – Foundations | **v1.1** (Dec 7, 2026) | 70 (60 + 10 trial) | 120 min | 720 / 1,000 | $99 | **No**\* | [CCAO-F v1.1 Guide](tracks/ccao-f-v1.1.md) | [Take CCAO-F Diagnostic →](https://aicertmocks.com/ccao-f/) |
+| **CCAR-P** | Claude Certified Architect – Professional | **v1.1** (Dec 7, 2026) | 70 (60 + 10 trial) | 120 min | 720 / 1,000 | $175 | Yes | [CCAR-P v1.1 Guide](tracks/ccar-p-v1.1.md) | [Take CCAR-P Diagnostic →](https://aicertmocks.com/ccar-p/) |
+| **CCDV-P** | Claude Certified Developer – Professional | **v1.0** (Nov 2026) | 70 (60 + 10 trial) | 120 min | 720 / 1,000 | $175 | Yes | [CCDV-P v1.0 Guide](tracks/ccdv-p-v1.0.md) | [Take CCDV-P Diagnostic →](https://aicertmocks.com/ccdv-p/) |
+
+*\*Per Anthropic Partner Academy, **CCAO-F** does not count toward Claude Partner Network (CPN) tier eligibility.*
+
+---
+
+## What Changed in December 2026?
+
+Many third-party blog posts and older prep sheets still reference pre-December 2026 drafts. Key updates verified directly from the latest official PDFs:
+
+1. **CCAR-F updated to v1.2 (December 2026)**:
+   - Expanded Domain 3 (Claude Code Configuration & Workflows) with **`REVIEW.md`** for repository-scoped code review instructions, **`--max-turns`** and **`--max-budget-usd`** CLI caps, **`--system-prompt` / `--append-system-prompt`** flags, settings permission rules, and **Claude Code hooks** for deterministic enforcement.
+   - Expanded Domain 5 (Context Management & Reliability) with **sliding windows** over conversation history/retrieved results and **tool-definition context budget** tradeoffs.
+   - Official **Out-of-Scope list (p. 41)** explicitly excludes SSE streaming, OAuth/API key rotation, prompt-caching implementation mechanics, vision, rate limiting, and cloud-provider specifics (AWS Bedrock / Vertex AI / Foundry) — those belong to **CCDV-F** or **CCAR-P** instead.
+2. **CCDV-F, CCAO-F, and CCAR-P updated to v1.1 (December 7, 2026)**:
+   - Standardized at **70 total scenario items (60 scored + 10 unidentified unscored trial items)** in 120 minutes (`1.71 min/question` pacing vs `2.0 min/question` on CCAR-F).
+   - **CCDV-F v1.1** puts **20%** on Applications & Integration (SSE terminal events `message_stop` vs `content_block_stop`, Anthropic error classes, Files API ingestion) and **17%** on Agents & Workflows (self-hosted vs Claude Managed Agents).
+   - **CCAR-P v1.1** puts **21%** on Integration (contextual RAG vs agentic search vs full context, idempotency, progressive discovery) and explicitly compares first-party Anthropic API vs Bedrock, Vertex AI, and Microsoft Foundry.
+3. **CCDV-P launched at v1.0 (November 2026)**:
+   - Focuses on operating live production Claude services and **Agent Fleet Operations** (Domain 8, 10%: parallel coding agents on isolated Git worktrees, shadow-mode AI code review, unattended incident responders, enterprise MCP allowlists).
+
+---
+
+## Which Exam Should You Take?
+
+| Your Day-to-Day Role | Recommended First Exam | Next Step |
+|---|---|---|
+| Solutions architect / AI engineer designing multi-agent workflows, MCP servers, and Claude Code CI/CD | **[CCAR-F (v1.2)](tracks/ccar-f-v1.2.md)** | [CCAR-P (v1.1)](tracks/ccar-p-v1.1.md) |
+| Backend / full-stack / AI engineer shipping Messages API apps, streaming, prompt caching, evals, and security | **[CCDV-F (v1.1)](tracks/ccdv-f-v1.1.md)** | [CCDV-P (v1.0)](tracks/ccdv-p-v1.0.md) |
+| Non-developer consultant, PM, ops, marketing, or delivery lead using `claude.ai` (Projects, Artifacts, Skills, Connectors) | **[CCAO-F (v1.1)](tracks/ccao-f-v1.1.md)** | — |
+| Enterprise architect owning Bedrock / Vertex AI / Foundry deployments, compliance, ZDR, and ADRs | **[CCAR-P (v1.1)](tracks/ccar-p-v1.1.md)** | — |
+| Senior/staff engineer or SRE running production LLM SLOs, distributed tracing, and coding-agent fleets | **[CCDV-P (v1.0)](tracks/ccdv-p-v1.0.md)** | — |
+
+---
+
+## Official Program Policies Quick Reference
+
+- **Eligibility:** Open to individuals affiliated with an organization in the **Claude Partner Network (CPN)** via Anthropic Partner Academy.
+- **Delivery:** Pearson VUE (**OnVUE** online proctored or physical Pearson VUE test center).
+- **Scoring:** Scaled **100–1,000**; **720** required to pass on all 5 exams. No penalty for guessing — never leave an item blank.
+- **Cancel / Reschedule Windows:** **1 hour** before OnVUE online appointments; **48 hours** before physical test center appointments (late cancellations or no-shows forfeit the exam fee).
+- **Retake Policy:** **14-day** wait after 1st failed attempt, **30-day** wait after 2nd, **90-day** wait after 3rd; max **4 attempts per exam per rolling 12-month period** (full fee applies each attempt).
+- **Validity & Renewal:** Valid for **12 months** (Credly digital badge). On-time renewal is a **free, non-proctored assessment** on the Anthropic Partner Academy unless Anthropic requires a full retake for major blueprint changes.
+
+See [checklists/exam-day-and-study-plan.md](checklists/exam-day-and-study-plan.md) for time-pacing math, OnVUE room prep, and a 7-day study schedule.
+
+---
+
+## Official Primary Sources
+
+- [Anthropic Partner Certifications Hub (Official Exam Guides & PDFs)](https://anthropic-partners.skilljar.com/page/partner-certifications)
+- [Pearson VUE – Anthropic Testing Portal](https://www.pearsonvue.com/us/en/anthropic.html)
+- [Claude Partner Network](https://claude.com/partners)
+
+---
+
+## Interactive Practice & Timed Mock Exams
+
+Want to test your readiness under real Pearson VUE pacing?
+
+- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks with domain-by-domain scoring and rationales, plus optional full-length 120-minute timed mock exams for [CCAR-F v1.2](https://aicertmocks.com/ccar-f/) and [CCDV-F v1.1](https://aicertmocks.com/ccdv-f/).
+
+---
+
+## Contributing & License
+
+Spotted a new official exam guide version or a blueprint update on Anthropic Partner Academy? Open an issue or PR with a link to the official guide!
+
+Licensed under **[CC BY 4.0](LICENSE)** — free to share, adapt, and use in internal team study groups with attribution to [AI Cert Mocks (aicertmocks.com)](https://aicertmocks.com/).
