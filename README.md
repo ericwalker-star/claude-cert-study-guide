@@ -61,7 +61,8 @@ Many third-party blog posts and older prep sheets still reference pre-December 2
 - **Retake Policy:** **14-day** wait after 1st failed attempt, **30-day** wait after 2nd, **90-day** wait after 3rd; max **4 attempts per exam per rolling 12-month period** (full fee applies each attempt).
 - **Validity & Renewal:** Valid for **12 months** (Credly digital badge). On-time renewal is a **free, non-proctored assessment** on the Anthropic Partner Academy unless Anthropic requires a full retake for major blueprint changes.
 
-See [checklists/exam-day-and-study-plan.md](checklists/exam-day-and-study-plan.md) for time-pacing math, OnVUE room prep, and a 7-day study schedule.
+- **Fee & Retake Budget Planner:** See the interactive [Claude Certification Cost, Cooling-Off & Retake Calculator](https://aicertmocks.com/claude-certification-cost/) for side-by-side fees (`$99` / `$125` / `$175`), cooling-off timelines, and multi-track budgeting.
+- See [checklists/exam-day-and-study-plan.md](checklists/exam-day-and-study-plan.md) for time-pacing math, OnVUE room prep, and a 7-day study schedule.
 
 ---
 
@@ -77,7 +78,11 @@ See [checklists/exam-day-and-study-plan.md](checklists/exam-day-and-study-plan.m
 
 Want to test your readiness under real Pearson VUE pacing?
 
-- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks with domain-by-domain scoring, persistent **Wrong-Answer Drill mode**, and full-length 120-minute timed mock exams — including **3 complete 60-question CCAR-F v1.2 mocks (180 original scenario items)** aligned to the December 2026 guide ([CCAR-F v1.2](https://aicertmocks.com/ccar-f/)) and **2 complete 70-question CCDV-F v1.1 mocks (140 items)** ([CCDV-F v1.1](https://aicertmocks.com/ccdv-f/)).
+- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks (50 items) with domain-by-domain scoring, persistent **Wrong-Answer Drill mode**, and **7 full-length 120-minute timed mock exams (460 additional original scenario items — 510 total)** aligned to December 2026 official guides:
+  - **[CCAR-F v1.2](https://aicertmocks.com/ccar-f/)**: 3 full-length 60-question mocks (180 items)
+  - **[CCDV-F v1.1](https://aicertmocks.com/ccdv-f/)**: 2 full-length 70-question mocks (140 items, incl. Select-TWO multi-select)
+  - **[CCAO-F v1.1](https://aicertmocks.com/ccao-f/)**: 2 full-length 70-question non-developer workplace mocks (140 items, incl. Select-TWO multi-select)
+- Planning fees across multiple tracks? Try the [Claude Certification Cost & Retake Fee Calculator](https://aicertmocks.com/claude-certification-cost/).
 
 ---
 

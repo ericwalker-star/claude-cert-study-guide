@@ -1,7 +1,7 @@
 # CCAO-F Study Guide — Claude Certified Associate – Foundations (v1.1, Dec 7, 2026)
 
 > Blueprint checklist verified against the official **Version 1.1 (December 7, 2026)** Exam Guide.  
-> **Practice:** [Free 10-Question CCAO-F v1.1 Diagnostic →](https://aicertmocks.com/ccao-f/)
+> **Practice:** [Free 10-Question Diagnostic & 2 Full 70-Q CCAO-F v1.1 Mocks →](https://aicertmocks.com/ccao-f/) · [Official Fee & Retake Calculator →](https://aicertmocks.com/claude-certification-cost/)
 
 ## Exam Snapshot
 
@@ -61,12 +61,24 @@ Every domain in CCAO-F tests applied workplace judgment (no memorization of API 
 
 ### Domain 6: Responsible Use, Data Protection, and Governance (17% · ~12 items)
 - [ ] **Use-Case Appropriateness**: Classify requests as appropriate, appropriate with safeguards, or inappropriate under Anthropic Usage Policy; vet third-party Skills/connectors
-- [ ] **Data Protection in Practice**: Classify data sensitivity, **redact and de-identify sensitive files (including free-text note columns)** before upload, understand incognito & memory boundaries
+- [ ] **Data Protection in Practice**: Classify data sensitivity, **redact and de-identify sensitive files (including free-text note columns)** before upload, understand incognito & memory boundaries (incognito controls retention/memory, not upload disclosure)
 - [ ] **Policy, Ethics, and Diligence**: Spot bias, transparency requirements, compliance lapses, and distinguish organizational policy gaps from user training gaps
+
+---
+
+## High-Yield CCAO-F v1.1 Exam Traps & Out-of-Scope Notes
+
+- **No coding or API memorization**: You do **not** need to memorize API pricing tables, token limits, rate limits, HTTP status codes, or SDK flags. Every scenario lives inside workplace `claude.ai` usage (Projects, Artifacts, Skills, Research, Code-Executed Analysis, Connectors, Memory, Incognito).
+- **Never ask Claude to self-verify citations**: For attributed quotes, legal/regulatory claims, or statistics, verify against primary sources independently — asking Claude *"Are you sure?"* is a classic distractor.
+- **Use Code-Executed Analysis for exact arithmetic**: Whenever a spreadsheet, financial summary, or reconciliation requires exact totals/percentages, select code-executed analysis rather than prose estimation.
+- **Incognito ≠ data redaction**: Incognito chats control conversation history and memory persistence; they do **not** make uploading unredacted PII/confidential spreadsheets compliant. Always strip identifiers **including free-text note/comment columns** before uploading.
+- **Watch Select-TWO multi-select items**: Like CCDV-F v1.1, the 70-item exam includes multi-select workplace scenarios — check the required option count before moving on.
+- **Isolate Projects across clients**: Put stable global norms in Project instructions, task-specific constraints in individual prompts, and separate Projects by client/workstream to stop cross-client knowledge or memory drift.
 
 ---
 
 ## Test Your Readiness
 
-- **[Take the Free 10-Question CCAO-F v1.1 Diagnostic](https://aicertmocks.com/ccao-f/)** — no sign-up, instant 6-domain breakdown.
+- **[CCAO-F v1.1 Practice Simulator](https://aicertmocks.com/ccao-f/)** — free no-signup **10-question diagnostic** (6-domain breakdown + persistent wrong-answer drill) plus **2 full-length 70-question / 120-minute timed mocks (140 non-developer workplace items, incl. Select-TWO)**.
+- Check [Claude Certification Cost & Retake Policies](https://aicertmocks.com/claude-certification-cost/) (`$99` fee, CPN tier note, 14/30/90-day retake windows).
 - Back to [All 5 Tracks Overview](../README.md).

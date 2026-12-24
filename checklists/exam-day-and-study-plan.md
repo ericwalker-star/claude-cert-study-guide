@@ -33,7 +33,7 @@
 - [ ] Know the cancellation deadlines so you don't forfeit the exam fee:
   - **OnVUE (Online Proctored):** Cancel or reschedule at least **1 hour** before appointment time.
   - **Physical Test Center:** Cancel or reschedule at least **48 hours** before appointment time.
-- [ ] Know retake waiting periods: **14 days** (after 1st fail) → **30 days** (after 2nd) → **90 days** (after 3rd); max **4 attempts per exam per 12 months**.
+- [ ] Know retake waiting periods: **14 days** (after 1st fail) → **30 days** (after 2nd) → **90 days** (after 3rd); max **4 attempts per exam per 12 months** (estimate multi-exam or retake costs with the [Claude Certification Cost Calculator](https://aicertmocks.com/claude-certification-cost/)).
 
 ### 24 Hours Before OnVUE
 - [ ] Run the official Pearson VUE **OnVUE System Test** on the exact laptop, webcam, mic, and network you will use (disable corporate VPNs/firewalls that block proctoring streams).
