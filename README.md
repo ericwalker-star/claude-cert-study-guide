@@ -42,6 +42,8 @@ Many third-party blog posts and older prep sheets still reference pre-December 2
 
 ## Which Exam Should You Take?
 
+Not sure between Architect and Developer? Compare domain weights, p. 41 out-of-scope traps, and study order in the interactive [CCAR-F vs CCDV-F Track Recommender & Comparison Guide](https://aicertmocks.com/ccar-f-vs-ccdv-f/).
+
 | Your Day-to-Day Role | Recommended First Exam | Next Step |
 |---|---|---|
 | Solutions architect / AI engineer designing multi-agent workflows, MCP servers, and Claude Code CI/CD | **[CCAR-F (v1.2)](tracks/ccar-f-v1.2.md)** | [CCAR-P (v1.1)](tracks/ccar-p-v1.1.md) |
@@ -82,7 +84,7 @@ Want to test your readiness under real Pearson VUE pacing?
   - **[CCAR-F v1.2](https://aicertmocks.com/ccar-f/)**: 3 full-length 60-question mocks (180 items)
   - **[CCDV-F v1.1](https://aicertmocks.com/ccdv-f/)**: 2 full-length 70-question mocks (140 items, incl. Select-TWO multi-select)
   - **[CCAO-F v1.1](https://aicertmocks.com/ccao-f/)**: 2 full-length 70-question non-developer workplace mocks (140 items, incl. Select-TWO multi-select)
-- Planning fees across multiple tracks? Try the [Claude Certification Cost & Retake Fee Calculator](https://aicertmocks.com/claude-certification-cost/).
+- Deciding between tracks or planning fees? Compare [CCAR-F vs CCDV-F (Architect vs Developer Interactive Chooser)](https://aicertmocks.com/ccar-f-vs-ccdv-f/) or try the [Claude Certification Cost & Retake Fee Calculator](https://aicertmocks.com/claude-certification-cost/).
 
 ---
 
