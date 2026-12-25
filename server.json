@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ericwalker-star/claude-cert-study-guide",
+  "title": "AI Cert Mocks – Claude Certification Study & Drill",
+  "description": "Free Dec 2026 Claude Certification blueprints (CCAR-F v1.2, CCDV-F v1.1) and 50 diagnostic items.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aicertmocks.com/",
+  "icons": [
+    {
+      "src": "https://aicertmocks.com/images/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ericwalker-star/claude-cert-study-guide",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aicertmocks.com/api/mcp"
+    }
+  ]
+}

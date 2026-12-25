@@ -3,9 +3,76 @@
 > Open-source, blueprint-aligned study checklists and exam-day references for all **5 official Anthropic Claude Certification tracks** — verified against December 2026 official Anthropic Partner Academy exam guides and Pearson VUE policies.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Free MCP Server](https://img.shields.io/badge/MCP%20Server-Streamable%20HTTP-2563EB)](https://aicertmocks.com/api/mcp)
 [![Practice Simulator](https://img.shields.io/badge/Free%20Diagnostics-aicertmocks.com-C25E2E)](https://aicertmocks.com/)
 
-**Independent resource:** Maintained by [AI Cert Mocks](https://aicertmocks.com/). Not affiliated with, endorsed by, or sponsored by Anthropic, PBC or Pearson VUE. Contains **zero leaked exam questions** — every checklist is mapped strictly to publicly published official blueprints.
+**Independent resource:** Maintained by [AI Cert Mocks](https://aicertmocks.com/). Not affiliated with, endorsed by, or sponsored by Anthropic, PBC or Pearson VUE. Contains **zero leaked exam questions** — every checklist and diagnostic item is mapped strictly to publicly published official blueprints.
+
+---
+
+## Free Read-Only MCP Server & Claude Code Skill
+
+Drill December 2026 Claude Certification scenarios, check official blueprint weights, and avoid p. 41 out-of-scope traps **directly inside Claude Code, Cursor, Claude Desktop, or VS Code** — no API key or sign-up required.
+
+### Option 1: Remote Streamable HTTP (Recommended — Zero Install)
+
+**Claude Code CLI:**
+
+```bash
+claude mcp add --transport http aicertmocks https://aicertmocks.com/api/mcp
+```
+
+**Cursor / Claude Desktop / `.mcp.json`:**
+
+```json
+{
+  "mcpServers": {
+    "aicertmocks": {
+      "type": "http",
+      "url": "https://aicertmocks.com/api/mcp"
+    }
+  }
+}
+```
+
+### Option 2: Local stdio MCP Server (Node 18+, Zero Dependencies)
+
+Prefer running a local stdio server from this repository?
+
+```json
+{
+  "mcpServers": {
+    "aicertmocks": {
+      "command": "npx",
+      "args": ["-y", "github:ericwalker-star/claude-cert-study-guide"]
+    }
+  }
+}
+```
+
+Or clone and run `node mcp/server.mjs` directly (override endpoint via `AICERTMOCKS_MCP_URL`).
+
+### Available MCP Tools & Prompts
+
+| Tool / Prompt | What it does |
+|---|---|
+| `list_claude_cert_exams` | Lists all 5 December 2026 tracks, item counts, fees, CPN tier credit rules, and Pearson VUE retake/renewal policies |
+| `get_exam_blueprint` | Returns weighted domains, objectives, Dec 2026 changelog (`REVIEW.md`, `--max-turns`, hooks, sliding windows), and official out-of-scope traps |
+| `get_diagnostic_questions` | Fetches 1–10 free original scenario-based diagnostic items (with `include_answers=false` for spoiler-free interactive quizzing) |
+| `check_diagnostic_answer` | Grades any diagnostic question ID with full explanation + option-by-option distractor rationales |
+| `recommend_cert_track` | Recommends CCAR-F v1.2 vs CCDV-F v1.1 vs CCAO-F vs Professional tracks based on role, coding focus, and CPN credit needs |
+| Prompt: `claude_cert_quick_quiz` | Launches a guided 5-question interactive scenario drill (1 question at a time) |
+| Prompt: `claude_cert_study_plan` | Builds a domain-weighted study schedule + out-of-scope avoidance checklist |
+
+### Claude Code Skill: `/claude-cert-drill`
+
+This repo also ships a ready-to-use Claude Code Skill at [`.claude/skills/claude-cert-drill/SKILL.md`](.claude/skills/claude-cert-drill/SKILL.md). Copy `.claude/skills/claude-cert-drill` into your project or `~/.claude/skills/`, then run:
+
+```text
+/claude-cert-drill ccar-f quiz
+/claude-cert-drill ccdv-f blueprint
+/claude-cert-drill compare
+```
 
 ---
 

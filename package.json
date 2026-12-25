@@ -1,0 +1,33 @@
+{
+  "name": "claude-cert-study-guide",
+  "version": "1.0.0",
+  "description": "Open-source Dec 2026 Claude Certification study checklists, Claude Code Skill, and free read-only MCP server (CCAR-F v1.2, CCDV-F v1.1, CCAO-F v1.1, CCAR-P v1.1, CCDV-P v1.0).",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "bin": {
+    "claude-cert-mcp": "./mcp/server.mjs"
+  },
+  "scripts": {
+    "mcp": "node mcp/server.mjs",
+    "test:mcp": "node mcp/test-stdio.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ericwalker-star/claude-cert-study-guide.git"
+  },
+  "homepage": "https://aicertmocks.com/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "claude-certification",
+    "ccar-f",
+    "ccdv-f",
+    "ccao-f",
+    "anthropic",
+    "study-guide"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
