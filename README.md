@@ -4,6 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Free MCP Server](https://img.shields.io/badge/MCP%20Server-Streamable%20HTTP-2563EB)](https://aicertmocks.com/api/mcp)
+[![claude-cert-study-guide MCP server](https://glama.ai/mcp/servers/ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/servers/ericwalker-star/claude-cert-study-guide)
 [![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
 [![Practice Simulator](https://img.shields.io/badge/Free%20Diagnostics-aicertmocks.com-C25E2E)](https://aicertmocks.com/)
 
@@ -55,12 +56,12 @@ Or clone and run `node mcp/server.mjs` directly (override endpoint via `AICERTMO
 
 ### Browse & Test Online on Glama
 
-This MCP server is published in the Official MCP Registry (`io.github.ericwalker-star/claude-cert-study-guide`) and indexed on **[Glama MCP Connectors](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)**. Before installing anything locally, you can visit the Glama listing to:
+This MCP server is published in the Official MCP Registry (`io.github.ericwalker-star/claude-cert-study-guide`) and indexed on Glama as both an open-source **[Glama MCP Server](https://glama.ai/mcp/servers/ericwalker-star/claude-cert-study-guide)** and a hosted **[Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)**. Before installing anything locally, you can visit the Glama listing to:
 
 - Browse all 5 tools and 2 prompts and check the server's quality score
 - Test the live endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
-[![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
+[![claude-cert-study-guide MCP server](https://glama.ai/mcp/servers/ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/servers/ericwalker-star/claude-cert-study-guide) [![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
 
 ### Available MCP Tools & Prompts
 
