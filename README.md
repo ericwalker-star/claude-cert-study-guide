@@ -4,6 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Free MCP Server](https://img.shields.io/badge/MCP%20Server-Streamable%20HTTP-2563EB)](https://aicertmocks.com/api/mcp)
+[![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
 [![Practice Simulator](https://img.shields.io/badge/Free%20Diagnostics-aicertmocks.com-C25E2E)](https://aicertmocks.com/)
 
 **Independent resource:** Maintained by [AI Cert Mocks](https://aicertmocks.com/). Not affiliated with, endorsed by, or sponsored by Anthropic, PBC or Pearson VUE. Contains **zero leaked exam questions** — every checklist and diagnostic item is mapped strictly to publicly published official blueprints.
@@ -51,6 +52,15 @@ Prefer running a local stdio server from this repository?
 ```
 
 Or clone and run `node mcp/server.mjs` directly (override endpoint via `AICERTMOCKS_MCP_URL`).
+
+### Browse & Test Online on Glama
+
+This MCP server is published in the Official MCP Registry (`io.github.ericwalker-star/claude-cert-study-guide`) and indexed on **[Glama MCP Connectors](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)**. Before installing anything locally, you can visit the Glama listing to:
+
+- Browse all 5 tools and 2 prompts and check the server's quality score
+- Test the live endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![AI Cert Mocks MCP connector](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ericwalker-star/claude-cert-study-guide)
 
 ### Available MCP Tools & Prompts
 
