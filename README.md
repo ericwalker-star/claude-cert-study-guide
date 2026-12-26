@@ -67,11 +67,11 @@ This MCP server is published in the Official MCP Registry (`io.github.ericwalker
 
 | Tool / Prompt | What it does |
 |---|---|
-| `list_claude_cert_exams` | Lists all 5 December 2026 tracks, item counts, fees, CPN tier credit rules, and Pearson VUE retake/renewal policies |
-| `get_exam_blueprint` | Returns weighted domains, objectives, Dec 2026 changelog (`REVIEW.md`, `--max-turns`, hooks, sliding windows), and official out-of-scope traps |
-| `get_diagnostic_questions` | Fetches 1–10 free original scenario-based diagnostic items (with `include_answers=false` for spoiler-free interactive quizzing) |
+| `list_claude_cert_exams` | Lists all 5 December 2026 Anthropic tracks (+ 3 cross-vendor AI governance/cloud/audit tracks), item counts, fees, CPN tier credit rules, and Pearson VUE retake/renewal policies |
+| `get_exam_blueprint` | Returns weighted domains, objectives, Dec 2026 changelog (`REVIEW.md`, `--max-turns`, hooks, sliding windows), and official out-of-scope traps across all 8 supported AI certifications |
+| `get_diagnostic_questions` | Fetches 1–10 free original scenario-based diagnostic items across 8 tracks (80 free items total, with `include_answers=false` for spoiler-free interactive quizzing) |
 | `check_diagnostic_answer` | Grades any diagnostic question ID with full explanation + option-by-option distractor rationales |
-| `recommend_cert_track` | Recommends CCAR-F v1.2 vs CCDV-F v1.1 vs CCAO-F vs Professional tracks based on role, coding focus, and CPN credit needs |
+| `recommend_cert_track` | Recommends CCAR-F v1.2 vs CCDV-F v1.1 vs CCAO-F vs Professional or cross-vendor AI tracks (`AIGP`, `AIB-C01`, `AAIA`) based on role, coding focus, and CPN credit needs |
 | Prompt: `claude_cert_quick_quiz` | Launches a guided 5-question interactive scenario drill (1 question at a time) |
 | Prompt: `claude_cert_study_plan` | Builds a domain-weighted study schedule + out-of-scope avoidance checklist |
 
@@ -161,11 +161,15 @@ Not sure between Architect and Developer? Compare domain weights, p. 41 out-of-s
 
 Want to test your readiness under real Pearson VUE pacing?
 
-- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** for all 5 tracks (50 items) with domain-by-domain scoring, persistent **Wrong-Answer Drill mode**, and **7 full-length 120-minute timed mock exams (460 additional original scenario items — 510 total)** aligned to December 2026 official guides:
+- **[AI Cert Mocks](https://aicertmocks.com/)** offers free, no-signup **10-question diagnostics** across 8 AI certification blueprints (80 free items) with domain-by-domain scoring, persistent **Wrong-Answer Drill mode**, and **7 full-length 120-minute timed mock exams (460 additional original scenario items — 540 total)** aligned to December 2026 official guides:
   - **[CCAR-F v1.2](https://aicertmocks.com/ccar-f/)**: 3 full-length 60-question mocks (180 items)
   - **[CCDV-F v1.1](https://aicertmocks.com/ccdv-f/)**: 2 full-length 70-question mocks (140 items, incl. Select-TWO multi-select)
   - **[CCAO-F v1.1](https://aicertmocks.com/ccao-f/)**: 2 full-length 70-question non-developer workplace mocks (140 items, incl. Select-TWO multi-select)
-- Deciding between tracks or planning fees? Compare [CCAR-F vs CCDV-F (Architect vs Developer Interactive Chooser)](https://aicertmocks.com/ccar-f-vs-ccdv-f/) or try the [Claude Certification Cost & Retake Fee Calculator](https://aicertmocks.com/claude-certification-cost/).
+- **Additional Multi-Vendor AI Certification Free Diagnostics (also queryable via `/api/mcp`)**:
+  - **[IAPP AIGP (BoK v2.1)](https://aicertmocks.com/aigp/)**: AI Governance Professional blueprint breakdown + free 10-question scenario diagnostic
+  - **[AWS AI Business Strategist (AIB-C01 Beta)](https://aicertmocks.com/aib-c01/)**: AWS AIB-C01 v1.0 domain guide + free 10-question diagnostic
+  - **[ISACA Advanced in AI Audit (AAIA)](https://aicertmocks.com/aaia/)**: ISACA AAIA ECO domain guide + free 10-question diagnostic
+- Deciding between tracks or planning fees? Compare [CCAR-F vs CCDV-F (Architect vs Developer Interactive Chooser)](https://aicertmocks.com/ccar-f-vs-ccdv-f/), read the [Claude Code Certification Guide](https://aicertmocks.com/claude-code-certification/), or try the [Claude Certification Cost & Retake Fee Calculator](https://aicertmocks.com/claude-certification-cost/).
 
 ---
 
