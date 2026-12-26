@@ -98,6 +98,7 @@ This repo also ships a ready-to-use Claude Code Skill at [`.claude/skills/claude
 | **CCDV-P** | Claude Certified Developer – Professional | **v1.0** (Nov 2026) | 70 (60 + 10 trial) | 120 min | 720 / 1,000 | $175 | Yes | [CCDV-P v1.0 Guide](tracks/ccdv-p-v1.0.md) | [Take CCDV-P Diagnostic →](https://aicertmocks.com/ccdv-p/) |
 
 *\*Per Anthropic Partner Academy, **CCAO-F** does not count toward Claude Partner Network (CPN) tier eligibility.*
+- **Looking for "Claude Code Certification"?** Anthropic awards official proctored Claude Code credentials through **CCAR-F v1.2** (20% dedicated Claude Code Configuration & CI domain) and **CCDV-F v1.1** (CLI/IDE + MCP + Messages API), distinct from the free unproctored Skilljar course badge — see the [Claude Code Certification Path & Free Practice Test](https://aicertmocks.com/claude-code-certification/) and [CCAR-F vs CCDV-F Recommender](https://aicertmocks.com/ccar-f-vs-ccdv-f/).
 
 ---
 
