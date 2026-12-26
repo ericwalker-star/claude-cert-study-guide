@@ -115,6 +115,8 @@ Many third-party blog posts and older prep sheets still reference pre-December 2
    - **CCAR-P v1.1** puts **21%** on Integration (contextual RAG vs agentic search vs full context, idempotency, progressive discovery) and explicitly compares first-party Anthropic API vs Bedrock, Vertex AI, and Microsoft Foundry.
 3. **CCDV-P launched at v1.0 (November 2026)**:
    - Focuses on operating live production Claude services and **Agent Fleet Operations** (Domain 8, 10%: parallel coding agents on isolated Git worktrees, shadow-mode AI code review, unattended incident responders, enterprise MCP allowlists).
+4. **Japanese Exam Guides added across all 5 tracks (December 25, 2026)**:
+   - Anthropic Partner Academy published official **Japanese-language PDF Exam Guides** for all five tracks; a full-text diff confirmed the five English PDFs kept identical versions, domain weights, item counts, and objectives.
 
 ---
 
